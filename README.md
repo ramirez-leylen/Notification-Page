@@ -4,7 +4,7 @@ A simple notification page built with React, focused on rendering dynamic UI fro
 
 ## 🖼️ Preview
 
-![Project screenshot](/screenshot.png)
+![Project screenshot](./screenshot.png)
 
 ## 🛠️ Built With
 - React + Vite
