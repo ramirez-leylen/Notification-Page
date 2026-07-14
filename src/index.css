@@ -1,0 +1,133 @@
+/* general */
+
+:root {
+  --dark-blue: #282A37;
+  --light-blue: #515978;
+  --light-grey: #ECEDF2;
+  --green: #0F9687;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+  color: var(--dark-blue);
+  font-family: 'Plus Jakarta Sans', Arial, Helvetica, sans-serif;
+}
+
+/* header */
+
+.header {
+  padding: 24px;
+}
+
+.header__title {
+  font-size: 1.25rem;
+}
+
+/* notification inbox */
+
+.notificationInbox {
+  padding: 24px;
+}
+
+/* notification section */
+
+.notificationSection {
+  margin-bottom: 24px;
+}
+
+.notificationSection__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notificationSection__title {
+  display: inline;
+  color: var(--light-blue);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.notificationSection__line {
+  width: 100%;
+  border: 0;
+  border-top: 1px var(--light-grey) solid;
+
+}
+
+/* notification */
+
+.notification {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 0 28px var(--light-grey);
+}
+
+.notification__content {
+  width: 100%;
+}
+
+.notification__img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 100%;
+}
+
+.notification__header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.notification__title {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.notification__timestamp {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color:  var(--light-blue);
+}
+
+.notification__body {
+  width: 80%;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: var(--light-blue);
+  line-height: 1.25rem;
+}
+
+.notification__amount {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2px;
+  font-size: 0.625rem;
+  font-weight: 500;
+  color: white;
+  background-color: var(--green);
+  border-radius: 50%;
+}
+
+/* responsive design */
+
+@media (min-width: 768px) {
+  .notificationInbox {
+    padding: 24px 150px;
+  }
+}
